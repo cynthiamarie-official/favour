@@ -1,0 +1,129 @@
+/* ul{
+   list-style: none; 
+} */
+
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family:Arial, sans-serif ;
+    margin: 0;
+    padding: 0;
+    color: black;
+    background-color:lightgray;
+    
+}
+
+.container{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: antiquewhite;
+}
+
+header{
+    text-align: center;
+    padding: 20px 0;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+}
+
+.profile img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #4f46e6;
+
+}
+.badge{
+    position:absolute;
+    top:10px;
+    left:120px;
+    background-color: red;
+    color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    border-radius: 20px;
+    z-index: 2;
+}
+.about{
+    flex:1;
+}
+
+.about h2{
+    margin: 0;
+    color: #4f46e6;
+}
+
+.hobbies{
+    margin-top: 20px;
+}
+.hobbies-box{
+    height: 100px;
+    overflow: auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #f9fafb;
+}
+
+footer{
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+    background-color: #e2e8f8;
+}
+
+/* h1 {
+    color:green;
+    text-align:center;
+}
+.profile{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.profile-pic{
+    width: 120px;
+    height: 120px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    display: inline-block;
+    line-height: 120px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.badge{
+    display: inline-block;
+    background: red;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    position: relative;
+    top: -40px;
+    left: 50px;
+}
+
+p {
+    font-size:16px;
+}
+
+h2 {
+    color:blue;
+    display: inline;
+    
+
+}
+.box {
+    border: 1px solid hsl(0,100%,0);
+    padding: 5px;
+
+}
+
+.footer {
+    text-align:center;
+} */
